@@ -1,3 +1,6 @@
+<p style="margin:24px 0 8px"><a href="https://play.google.com/store/apps/details?id=in.personal.spendinbox" style="display:inline-block;padding:15px 24px;border-radius:12px;background:#075e54;color:#fff;font:600 18px/1.4 system-ui,sans-serif;text-decoration:none">Get MsgLedger on Google Play &rarr;</a></p>
+<p style="margin:0 0 24px;color:#555;font-size:14px">For Android &middot; &#8377;20 on Google Play</p>
+
 MsgLedger is an Android SMS app that brings everyday messaging, organised conversations and spending insights together. Read and send messages, find important OTPs, track purchases from banking SMS and manage monthly budgets—all in one place.
 
 Organised messaging
